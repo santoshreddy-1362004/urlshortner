@@ -1,0 +1,14 @@
+body { font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; padding-top: 60px; background: #f0f2f5; margin: 0; }
+.container { background: white; padding: 2.5rem; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); width: 420px; text-align: center; }
+.form { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+input { padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 15px; outline: none; transition: border 0.2s; }
+input:focus { border-color: #007bff; }
+button { padding: 12px; background: #007bff; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; font-weight: 600; transition: background 0.2s; }
+button:hover { background: #0056b3; }
+button:disabled { background: #ccc; cursor: not-allowed; }
+.result { margin-top: 24px; padding: 16px; background: #e8f5e9; border-radius: 8px; border: 1px solid #c8e6c9; }
+.link { display: block; margin: 10px 0; color: #007bff; font-weight: bold; word-break: break-all; text-decoration: none; }
+.analytics { font-size: 14px; color: #555; margin: 8px 0; }
+.qr-section { margin-top: 16px; padding-top: 16px; border-top: 1px solid #c8e6c9; }
+.qr-code { margin-top: 8px; border-radius: 4px; }
+.error { color: #d32f2f; margin-top: 16px; font-weight: 500; }
